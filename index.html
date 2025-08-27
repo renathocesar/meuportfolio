@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renato | Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><!--Menu-->
+    <header>
+        <nav>
+            <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main><!--Conteudo principal-->
+        <section id="inicio"><!--Seção Inicial-->
+            <h1>Inicio</h1>
+            <div class="intro">
+                <p>Olá, seja bem-vindo! <br><br>Gosto de organizar dados, consertar planilhas rebeldes e criar automações. Estou estudando ADS para transformar essas soluções em aplicações web simples e úteis.</p>
+                <figure class="perfil">
+                    <img src="img/renato.jpg" alt="Retrato de Renato Cesar" class="avatar" width="200" height="300">
+                </figure>
+            </div>
+        </section>
+        <section id="sobre"><!--Seção Sobre-->
+            <h2>Sobre Mim</h2>
+            <p>Tenho 5 anos de experiência em contabilidade (conciliação bancária, análise patrimonial e fechamento), e hoje levo essa visão para a tecnologia. <br><br>Estou cursando Análise e Desenvolvimento de Sistemas e desenvolvo soluções práticas: automações em Excel/VBA, organização de dados e páginas web com HTML, CSS e JavaScript para apoiar controles e indicadores. <br><br>Meu diferencial é unir rigor contábil com mentalidade de produto: entendo o problema, desenho um fluxo simples, protótipo e meço ganho de eficiência. <br><br>Já atuei coordenando rotinas e implementando melhorias operacionais em empresas de médio e grande porte — agora, com foco em automatizar processos e expor informações de forma clara para o time.</p>
+        </section>
+        <section id="formacao"><!--Seção Formação-->
+            <h2>Formação e Idiomas</h2>
+            <h3>Formação Acadêmica</h3>
+            <ul>
+                <li>Tecnólogo em Análise e Desenvolvimento de Sistemas - Uninter - 2027</li>
+                <li>Pós-graduação em Contabilidade Empresarial e Societária - Intervale - 2021</li>
+                <li>Bacharel em Ciências Contábeis - IBMR - 2018</li>
+            </ul>
+            <h3>Idiomas</h3>
+            <ul>
+                <li>Português - Nativo</li>
+                <li>Inglês - Básico (leitura) </li>
+            </ul>
+        </section>
+        <section id="portfolio"><!--Seção Portfólio-->
+            <h2>Meus projetos</h2>
+            <article>
+                <h3>Sistema de Cobrança em Python</h3>
+                <p>Foi desenvolvido um sistema de cobrança em Python para uma fábrica que vende camisetas em atacado.</p>
+                <a href="https://github.com/renathocesar/sistemadecobrancaservicos.git" target="_blank">Ver mais</a>
+            </article>
+            <article>
+                <h3>Criação de Site em forma de fórum (em construção)</h3>
+                <p>Desenvolvimento de site.</p>
+                <a href="https://github.com/renathocesar/siteestiloforum.git" target="_blank">Ver mais...</a>
+            </article> 
+        </section><!--Seção Contatos e Forms-->
+        <section id="contato">
+            <h2>Contato</h2>
+            <form method="get">
+            <label for="nome">Nome: </label>
+            <input type="text" name="nome" id="nome" placeholder="Seu nome" required>
+            <label for="email">E-mail: </label>
+            <input type="email" name="email" id="email" placeholder="seu@email.com" required>
+            <label for="mensagem">Mensagem: </label>
+            <textarea name="mensagem" id="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+            <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer><!--Rodapé-->
+            <p><small>© 2025 Renato Cesar - Portfólio para fins Educacionais - Uninter</small></p>
+    </footer>
+</body>
+</html>
